@@ -1,0 +1,14 @@
+body{
+  background-image: url("../../public/image/backgroung.jpg");
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+}
+
+.body-back{
+  background-color: rgba(0, 0, 0, 0.559);
+  border-radius: 20px;
+  height: 80vh;
+  width: 80vw;
+  margin-top: 10vh;
+}
